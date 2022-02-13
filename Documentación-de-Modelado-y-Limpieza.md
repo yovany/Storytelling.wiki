@@ -4,6 +4,8 @@ Para la elaboración del estudio se desarrollo una serie de pasos que permitiero
 * Calculo de nuevas métricas
 * Exportación de la nueva base de datos
 
+Este proceso se realizo en Python 3
+
 **Cargamos las librerias a usar**
 
 
