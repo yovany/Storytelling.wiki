@@ -331,7 +331,7 @@ df = df.assign(City = columna)
 df.to_csv('Salary_Survey_2021_Clean1.csv')
 ```
 
-**Adicional a los cambio implementados en este codigo, durante la implementación se identifico la necesidad de desarrollar métricas adicionales que se implementaron directamnete dentro del reporteador, a continuación se detallan las métricas creadas y el codigo implementado**
+**Adicional a los cambio implementados en este codigo, durante la implementación se identificó la necesidad de desarrollar métricas adicionales que se implementaron directamente dentro del reporteador, a continuación se detallan las métricas creadas y el codigo implementado**
 
 **Country count:**
 
