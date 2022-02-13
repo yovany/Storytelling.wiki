@@ -1,1 +1,0 @@
-[![](https://github.com/yovany/Storytelling/blob/02fd597674304445a0deb056d7e55bb99311c7a4/Captura%20de%20Pantalla%202022-02-12%20a%20la(s)%2019.57.17.png)](https://datastudio.google.com/reporting/5fecfb8b-5114-4429-a67b-f15d7aa1e142)
