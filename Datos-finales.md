@@ -1,6 +1,10 @@
 Despues del modelado de datos se obtiene el siguiente layout, resaltamos que el mayor cambio consiste en la conversión de divisas de los montos de los ingresos y la limpieza de los campos de Country y City.
 
 
+***
+
+
+
 |Campo|Tipo|Descripción|
 |:------|:------:|:------|
 |Timestamp|DATETIME|Fecha y hora del registro|
