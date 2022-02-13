@@ -1,3 +1,8 @@
+Para este estudio se tomo como fuente la base proporcionada por el sitio [www.askamanager.org](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)
+
+
+[Base de datos](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
+
 ### Layout Archivo Fuente
 
 |Campo|Tipo|Descripción|
