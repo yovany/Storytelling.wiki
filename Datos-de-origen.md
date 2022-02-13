@@ -1,7 +1,9 @@
-Para este estudio se tomo como fuente la base proporcionada por el sitio [www.askamanager.org](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)
-
+Para este estudio se tomo como fuente la base proporcionada por el sitio [www.askamanager.org](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html) quien por medio de un formulario recaba información sobre los salarios a través vez del mundo.
 
 [Base de datos](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
+
+
+El archivo cuenta con la siguiente información.
 
 ### Layout Archivo Fuente
 
